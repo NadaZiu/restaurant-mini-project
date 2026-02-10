@@ -6,6 +6,24 @@
   gap: 50px;
   padding: 25px 0;
   font-family: 'Oswald', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.rest-name{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.rest-name h1{
+  font-family: 'Oswald', sans-serif;
+   background: linear-gradient(90deg, #b11226, goldenrod);
+   background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.rest-name .logo{
+  width: 45px;
+  height: 45px;
 }
 
 .nav-motard a {
